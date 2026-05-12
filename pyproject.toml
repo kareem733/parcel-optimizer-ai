@@ -1,0 +1,15 @@
+[project]
+name = "parcel-packaging-optimizer"
+version = "0.1.0"
+description = "Computer vision and linear optimization app for assigning detected parcels to containers."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Kareem" }]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]

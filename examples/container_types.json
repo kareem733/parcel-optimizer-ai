@@ -1,0 +1,17 @@
+{
+  "Small": {
+    "capacity": 400000,
+    "cost": 2,
+    "max_count": 5
+  },
+  "Medium": {
+    "capacity": 600000,
+    "cost": 4,
+    "max_count": 2
+  },
+  "Large": {
+    "capacity": 800000,
+    "cost": 6,
+    "max_count": 3
+  }
+}
